@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Design tokens. Colour is reserved for meaning: green = approved/processed,
+   red = rejected/failed, amber = in progress, grey = draft/neutral. */
+@theme {
+  --color-canvas: #edf0f4;
+  --color-surface: #ffffff;
+  --color-line: #d3d9e2;
+  --color-ink: #1b2230;
+  --color-muted: #5b6577;
+  --color-primary: #1b2a4a;
+  --color-primary-hover: #26396a;
+  --color-link: #2b6cf0;
+  --color-ok: #1f7a4d;
+  --color-ok-bg: #e3f3ea;
+  --color-bad: #b3261e;
+  --color-bad-bg: #fbe8e6;
+  --color-warn: #8a5a00;
+  --color-warn-bg: #fff2d1;
+  --color-idle: #566074;
+  --color-idle-bg: #e9ecf1;
+  --font-sans: "IBM Plex Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+dialog::backdrop {
+  background: rgb(27 34 48 / 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

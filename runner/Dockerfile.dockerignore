@@ -1,0 +1,11 @@
+*
+!runner/
+!runner/*.py
+!runner/*.cjs
+!frontend/
+!frontend/package.json
+!frontend/package-lock.json
+!backend/
+!backend/apps/
+!backend/apps/executions/
+!backend/apps/executions/catalog.json

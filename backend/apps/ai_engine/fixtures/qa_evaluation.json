@@ -1,0 +1,30 @@
+{
+  "version": "checkout-v1",
+  "documents": [
+    {
+      "text": "# Checkout\n- The checkout must show the order total before payment.\n  Acceptance criteria: The total includes shipping.\n",
+      "requirements": [{"quote": "The checkout must show the order total before payment.", "kind": "functional", "criterion": "The total includes shipping.", "ambiguous": false, "draftable": true}]
+    },
+    {
+      "text": "## Non-functional requirements\n- The quote API shall respond within 250 milliseconds.\n",
+      "requirements": [{"quote": "The quote API shall respond within 250 milliseconds.", "kind": "non_functional", "ambiguous": false, "draftable": true}]
+    },
+    {
+      "text": "# Shipping\n- The checkout should update the shipping estimate within a reasonable time.\n",
+      "requirements": [{"quote": "The checkout should update the shipping estimate within a reasonable time.", "kind": "functional", "ambiguous": true, "draftable": false}]
+    },
+    {
+      "text": "# Order confirmation\nThe confirmation screen displays the order reference and receipt link.\n",
+      "requirements": [{"quote": "The confirmation screen displays the order reference and receipt link.", "kind": "functional", "ambiguous": false, "draftable": true}]
+    },
+    {
+      "text": "Project discussion notes. The checkout screenshots were reviewed Tuesday.\n",
+      "requirements": []
+    }
+  ],
+  "failures": [
+    {"status": "failed", "logs": "AssertionError: expected the total to be 0, received 500", "category": "inconclusive"},
+    {"status": "error", "logs": "The test framework could not be started.", "category": "environment"},
+    {"status": "passed", "logs": "1 passed in 0.38s", "category": null}
+  ]
+}

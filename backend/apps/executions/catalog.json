@@ -1,0 +1,6 @@
+{
+  "checkout-api-total": {"label": "Checkout total", "framework": "pytest", "selector": "test_checkout_total"},
+  "checkout-api-empty": {"label": "Empty cart total (demo regression)", "framework": "pytest", "selector": "test_empty_cart_total"},
+  "checkout-browser-total": {"label": "Checkout total in the browser", "framework": "playwright", "selector": "checkout-browser-total"},
+  "checkout-browser-validation": {"label": "Checkout rejects invalid quantities", "framework": "playwright", "selector": "checkout-browser-validation"}
+}
